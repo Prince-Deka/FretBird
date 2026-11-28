@@ -36,18 +36,12 @@ It is a single self-contained HTML file with no build step, no backend and no AP
 - **Progress screen:** fretboard mastery heatmap, weakest and strongest notes, time spent.
 - **Local-first:** progress is saved in the browser's `localStorage`.
 
-## Getting started
+## Website link
 
-```bash
-git clone https://github.com/<your-username>/fretbird.git
-cd fretbird
-# open the file directly, or serve it:
-python3 -m http.server 8000   # then visit http://localhost:8000/fretbird.html
-```
+https://prince-deka.github.io/FretBird/
 
-Any static host (GitHub Pages, Netlify, Vercel) works: just serve `fretbird.html`.
 
-## How it works
+## For Developers and Contributors.
 
 Everything is in `fretbird.html`, in this order:
 
