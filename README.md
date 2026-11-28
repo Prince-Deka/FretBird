@@ -4,7 +4,6 @@
 
 FretBird is a gamified web app that helps guitarists memorize every note on the fretboard. It uses short visual lessons, quizzes, spaced repetition and game mechanics (XP, levels, streaks, achievements, boss challenges). No guitar, microphone or audio is needed: everything runs on an interactive on-screen fretboard.
 
-It is a single self-contained HTML file with no build step, no backend and no API keys.
 
 ## Features
 
